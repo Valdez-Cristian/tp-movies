@@ -1,0 +1,27 @@
+# Tema "pasaporte": página de visas verde-gris, tinta azul marino, tapa bordó
+[theme]
+base = "light"
+primaryColor = "#7A1F3D"
+backgroundColor = "#F3F5F1"
+secondaryBackgroundColor = "#E4EAE3"
+textColor = "#172340"
+borderColor = "#C8D2C9"
+linkColor = "#7A1F3D"
+baseRadius = "small"
+showWidgetBorder = true
+font = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+headingFontSizes = ["3.2rem", "1.9rem", "1.35rem"]
+codeFont = "Martian Mono:https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600&display=swap"
+dataframeHeaderBackgroundColor = "#E4EAE3"
+# paleta categórica validada (dataviz: CVD ΔE adyacente ≥ 11,8 sobre #F3F5F1); un color por bloque
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#7A1F3D"
+textColor = "#F3EDE6"
+secondaryBackgroundColor = "#651733"
+borderColor = "#8E3452"
+
+[client]
+toolbarMode = "minimal"

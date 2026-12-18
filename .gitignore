@@ -1,0 +1,16 @@
+# datos: solo se sube lo que lee la app (el resto se regenera con pipeline/)
+data/*
+!data/processed/
+data/processed/*
+!data/processed/*.parquet
+data/processed/story_emb.parquet
+!data/processed/eda/
+!data/raw/
+data/raw/*
+!data/raw/hofstede.csv
+!data/raw/iso_regions.csv
+!data/raw/netflix_countries.tsv
+.venv/
+__pycache__/
+.pytest_cache/
+.env
